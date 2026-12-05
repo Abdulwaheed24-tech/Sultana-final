@@ -143,7 +143,7 @@ input{color:var(--txt)}
 .stt{display:inline-block;padding:2px 9px;font-size:11px;letter-spacing:1px;background:var(--gold);color:#fff;border-radius:var(--r);margin-left:6px}
 
 /* ===== luxury motion ===== */
-  body:not([data-anim="off"]) .sl.on .txt>*{animation:txtIn .9s cubic-bezier(.2,.7,.2,1) forwards}
+   body:not([data-anim="off"]) .sl.on .txt>*{animation:txtIn .9s cubic-bezier(.2,.7,.2,1) forwards}
 .sl.on .txt>*:nth-child(2){animation-delay:.14s!important}.sl.on .txt>*:nth-child(3){animation-delay:.28s!important}
 @keyframes txtIn{to{opacity:1;transform:none}}
 body:not([data-anim="off"]) .add,body:not([data-anim="off"]) .ok,body:not([data-anim="off"]) .btn{position:relative;overflow:hidden}
@@ -242,7 +242,7 @@ body[data-anim="off"] .trk *{transition:none!important;animation:none!important}
 .tb-x{position:absolute;top:3px;right:4px;width:26px;height:26px;font-size:13px;color:var(--mut)}
 .rdw.sm{height:46px;margin:0 28px}.sm .rd{top:25px}.sm .nd{top:27.5px;width:9px;height:9px;margin:-4.5px 0 0 -4.5px}.sm .lb{display:none}.sm .vn{top:-4px;width:50px;margin-left:-25px}
 /* top announcement strip (patti) */
-.tick{background:#ab3409;color:#fff;overflow:hidden;white-space:nowrap;height:34px;display:flex;align-items:center}
+  .tick{background:#ab3409;color:#fff;overflow:hidden;white-space:nowrap;height:34px;display:flex;align-items:center}
 .tk{display:flex;flex:none;animation:tkRun 58s linear infinite}
 .tk span{flex:none;padding:0 28px;font-size:14px;font-weight:600;letter-spacing:.3px}
 @keyframes tkRun{to{transform:translateX(-50%)}}
@@ -281,14 +281,14 @@ body[data-anim="off"] .trk *{transition:none!important;animation:none!important}
 <div class="rev"><button class="arr l" id="rPrev" aria-label="Previous">❮</button><div class="rv" id="rv"></div><button class="arr r" id="rNext" aria-label="Next">❯</button></div></section>
 
 <footer id="contact">
-  <div><h4>Contact Us</h4><p>Gujranwala, Pakistan</p><a href="mailto:Sultanacosmeticspk@gmail.com">Sultanacosmeticspk@gmail.com</a><a href="tel:03080078729">03080078729</a></div>
+ <div><h4>Contact Us</h4><p>Gujranwala, Pakistan</p><a href="mailto:Sultanacosmeticspk@gmail.com">Sultanacosmeticspk@gmail.com</a><a href="tel:03080078729">03080078729</a></div>
 <div><h4>Useful Links</h4><a href="#" data-cat="All">Home</a><a href="#" data-cat="Hair Oil">Oil</a><a href="#" data-cat="Shampoo">Shampoo</a></div>
 <p class="cp">© 2026 Sultana's Cosmetics · Developed by Hafiz Samama</p>
 </footer>
 <a class="wa" id="waFab" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
 <div id="ov"></div>
 <aside class="pan" id="menu"><button class="xb" id="menuX" aria-label="Close">✕</button><div style="height:46px"></div>
-<a href="#" data-cat="All">Home</a><a href="#" data-cat="Shampoo">Shampoo</a><a href="#" data-cat="Hair Oil">Hair Oil</a><a href="#" data-cat="Shower Gel">Shower Gel</a><a href="#" data-cat="Combo">Combo</a><a href="#" data-cat="Under Garments">Under Garments</a><a href="#" id="mMy">📦 My Orders</a><a href="#" id="mContact">Contact</a></aside>
+<a href="#" data-cat="All">Home</a><a href="#" data-cat="Shampoo">Shampoo</a><a href="#" data-cat="Hair Oil">Hair Oil</a><a href="#" data-cat="Shower Gel">Shower Gel</a><a href="#" data-cat="Combo">Combo</a><a href="#" data-cat="Under Garments">Under Garments</a><a href="#" id="mMy">📦 My Orders</a><a href="#" id="mApp">📲 Download App</a><a href="#" id="mContact">Contact</a><a href="#" id="mOrders" style="font-size:18px;color:var(--mut)">🔒 Orders</a></aside>
 <div id="srch"><input id="sIn" type="search" placeholder="Search products" autocomplete="off" aria-label="Search"></div>
 <aside class="pan" id="cartP" aria-label="Bag"><button class="xb" id="cartX" aria-label="Close bag">✕</button>
 <h3 class="s" style="font-size:26px">Your Bag (<span id="cc2">0</span>)</h3><div id="cItems" style="margin-top:10px"></div><div id="cTot" style="margin:12px 0"></div>
@@ -297,14 +297,20 @@ body[data-anim="off"] .trk *{transition:none!important;animation:none!important}
 <input id="cn" placeholder="Aapka Naam" autocomplete="name"><input id="cp" type="tel" inputmode="tel" placeholder="WhatsApp 03xxxxxxxxx" autocomplete="tel"><input id="ca" placeholder="Full Address - City, Area" autocomplete="street-address"></div>
 <div id="err" role="alert"></div><button class="ok" id="chk">CONFIRM ORDER ON WHATSAPP</button>
 </aside>
-<aside class="pan" id="myP" aria-label="My Orders"><button class="xb" id="myX" aria-label="Close">✕</button><h3 class="s" style="font-size:26px">My Orders</h3><div style="margin:12px 0"></div><div id="myList"></div></aside>
-<div id="modal" role="dialog" aria-modal="true"><div class="mb"><button class="xb" id="mX" aria-label="Close">✕</button><img id="mImg" alt=""><div class="mp"><h2 id="mName"></h2><div class="pr" style="font-size:18px"><s id="mOld"></s><b id="mPrice"></b></div><div class="low" id="mLow"></div><div class="mbt"><button id="mAdd" style="border:1px solid var(--ink)">ADD TO BAG</button><button id="mBuy" style="background:var(--ink);color:var(--onink)">BUY NOW</button></div></div></div></div>
+<aside class="pan" id="ordP" aria-label="Orders"><button class="xb" id="ordX" aria-label="Close">✕</button>
+<h3 class="s" style="font-size:26px">Orders</h3>
+<div id="ordLogin"><p style="font-size:13px;color:var(--mut);margin:8px 0">Sirf owner ke liye. Password likho.</p><input class="pwin" id="ordPw" type="password" placeholder="Password" autocomplete="current-password"><div id="ordErr" style="color:#c00;font-size:12px;min-height:16px;margin-bottom:6px"></div><button class="ok" id="ordGo">UNLOCK</button></div>
+<div id="ordBody" style="display:none"><div style="display:flex;gap:8px;margin:12px 0;flex-wrap:wrap"><button class="chip on" id="tNew">NEW</button><button class="chip" id="tDone">DONE</button><button class="chip" id="oRef" aria-label="Refresh">↻</button><button class="chip" id="oLock">🔒 LOCK</button></div><div id="ordList"></div></div></aside>
+<aside class="pan" id="myP" aria-label="My Orders"><button class="xb" id="myX" aria-label="Close">✕</button><h3 class="s" style="font-size:26px">My Orders</h3><div style="margin:12px 0"><button class="chip" id="myRef">↻ REFRESH</button> <button class="chip" id="myApp">📲 DOWNLOAD APP</button></div><div id="myList"></div></aside>
+<div id="modal" role="dialog" aria-modal="true"><div class="mb"><button class="xb" id="mX" aria-label="Close">✕</button><img id="mImg" alt=""><div class="mp"><h2 id="mName"></h2><div class="pr" style="font-size:18px"><s id="mOld"></s><b id="mPrice"></b></div><div class="low" id="mLow"></div><div class="mbt"><button id="mAdd" style="border:1px solid var(--ink)">ADD TO BAG</button><button id="mBuy" style="background:var(--ink);color:var(--onink)">BUY NOW</button></div><div class="rvw" id="rvw"><h4>Reviews</h4><div id="rvList"></div><div class="rvf"><input id="rvName" placeholder="Aapka Naam" maxlength="40" autocomplete="name"><div class="stars" id="rvStars" aria-label="Rating"><button data-v="1" aria-label="1 star">★</button><button data-v="2" aria-label="2 stars">★</button><button data-v="3" aria-label="3 stars">★</button><button data-v="4" aria-label="4 stars">★</button><button data-v="5" aria-label="5 stars">★</button></div><textarea id="rvText" rows="3" maxlength="400" placeholder="Apna review likho"></textarea><div id="rvErr" role="alert" style="color:#c00;font-size:12px;min-height:16px;margin-bottom:6px"></div><button class="ok" id="rvSend">SUBMIT REVIEW</button></div></div></div></div></div>
 <div id="toast" role="status"></div>
 <div id="trkBox" role="button" tabindex="0" aria-label="Track your order"></div>
 <div id="vanO" role="dialog" aria-modal="true" aria-label="Order placed"></div>
 
 <script>
-const ADMIN_WA="923080078729";
+  const ADMIN_WA="923080078729";
+/* Supabase: fill these 3 values (same in admin.html) */
+const SB_URL='https://mzgduxbfvzeyahjdmwrl.supabase.co',SB_KEY='sb_publishable_pduPuwhArVHEgcTEStBPdQ_yKo5dec2',ADMIN_EMAIL='hsamama023@gmail.com';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"'`]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','`':'&#96;'}[c]));
 const ph=t=>"data:image/svg+xml;utf8,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750"><rect width="600" height="750" fill="#f2f2f2"/><text x="300" y="360" font-family="Georgia,serif" font-size="54" fill="#111" text-anchor="middle" font-weight="700">Sultana's</text><text x="300" y="410" font-family="Arial" font-size="18" letter-spacing="7" fill="#f85606" text-anchor="middle">${esc(t)}</text></svg>`);
@@ -319,7 +325,11 @@ const defaultProducts=[
 {name:"Silk Sensation Shower Gel",sub:"300ML",price:480,oldPrice:600,cat:"Shower Gel"},
 {name:"Shampoo + Oil Combo",sub:"Complete Care Bundle",price:2499,oldPrice:2798,cat:"Combo"}
 ];
-const store={get(k,d=null){let v=null;try{v=localStorage.getItem(k)}catch(e){}return v===null?d:v},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}};
+let REMOTE=(()=>{try{return JSON.parse(localStorage.getItem('sultana_cache')||'{}')||{}}catch(e){return {}}})();
+const LOCAL_ONLY=['sultana_cart','lastOrder'];
+const PREVIEW=(()=>{try{return sessionStorage.getItem('sAuth')==='1'}catch(e){return false}})();
+const rs=k=>{const v=REMOTE[k];return v==null?null:(typeof v==='string'?v:JSON.stringify(v))};
+const store={get(k,d=null){let v=null;if(LOCAL_ONLY.includes(k)||PREVIEW){try{v=localStorage.getItem(k)}catch(e){}}if(v===null&&!LOCAL_ONLY.includes(k))v=rs(k);return v===null?d:v},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}};
 const readJSON=(k,d)=>{try{const v=JSON.parse(store.get(k,'null'));return Array.isArray(v)?v:d}catch(e){return d}};
 const clean=s=>String(s||'').replace(/[<>`]/g,'').replace(/\s+/g,' ').trim().substring(0,160);
 const num=v=>{const n=parseFloat(String(v).replace(/[^0-9.]/g,''));return isNaN(n)?0:n};
@@ -327,9 +337,8 @@ const fmt=n=>Number(n).toLocaleString('en-PK');
 const imgOf=p=>(p&&(p.img||(p.imgs&&p.imgs[0])))||ph(String(p&&p.cat||'COSMETICS').toUpperCase());
 const offPct=p=>{const o=num(p.oldPrice),n=num(p.price);return o>n&&n>0?Math.round((1-n/o)*100):0};
 const pkey=p=>(String(p.name||'')+'|'+String(p.sub||'')).trim().toLowerCase();
-const readObj=k=>{try{return JSON.parse(store.get(k,'{}'))||{}}catch(e){return {}}};
-const stockOf=p=>{const v=readObj('sultanaStock')[pkey(p)];return v==null?null:Number(v)};
-const readO=()=>readJSON('sultanaOrders',[]);
+let STOCK=REMOTE.__stock||{},RSUM=REMOTE.__rsum||{};
+const stockOf=p=>{const v=STOCK[pkey(p)];return v==null?null:Number(v)};
 const uuid=()=>(window.crypto&&crypto.randomUUID)?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c=='x'?r:(r&3|8)).toString(16)});
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),2200)}
 
@@ -348,7 +357,7 @@ $('dlv').onclick=e=>{const b=e.target.closest('.dopt');if(!b)return;$('cc').valu
 
 const ov=$('ov');
 function openP(id){$(id).classList.add('open');ov.style.display='block';document.body.style.overflow='hidden'}
-function closeAll(){['menu','cartP','myP'].forEach(i=>$(i).classList.remove('open'));ov.style.display='none';$('srch').style.display='none';$('modal').style.display='none';cur=null;const vo=$('vanO');if(vo){vo.className='';vo.innerHTML=''}document.body.style.overflow=''}
+function closeAll(){['menu','cartP','ordP','myP'].forEach(i=>$(i).classList.remove('open'));ov.style.display='none';$('srch').style.display='none';$('modal').style.display='none';cur=null;const vo=$('vanO');if(vo){vo.className='';vo.innerHTML=''}document.body.style.overflow=''}
 ov.onclick=closeAll;$('menuX').onclick=closeAll;$('cartX').onclick=closeAll;
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
 $('menuBtn').onclick=()=>openP('menu');
@@ -359,33 +368,131 @@ $('mContact').onclick=e=>{e.preventDefault();closeAll();$('contact').scrollIntoV
 $('waFab').href='https://wa.me/'+ADMIN_WA+'?text='+encodeURIComponent("Assalam o Alaikum, mujhe Sultana's Cosmetics ke bare me maloomat chahiye.");
 
 
+/* hidden admin: double-tap logo */
 let lastTap=0;$('logo').onclick=()=>{const n=Date.now();if(n-lastTap<450){lastTap=0;location.href='admin.html'}else{lastTap=n;scrollTo(0,0)}};
 
 /* orders */
+  const sbOn=()=>!!(SB_URL&&SB_KEY);
+const sbH=(tok,x={})=>({apikey:SB_KEY,...(tok?{Authorization:'Bearer '+tok}:{}),'Content-Type':'application/json',...x});
+const readQ=()=>{try{const v=JSON.parse(localStorage.getItem('sultana_pending')||'[]');return Array.isArray(v)?v:[]}catch(e){return []}};
+const postOrder=o=>fetch(SB_URL+'/rest/v1/orders',{method:'POST',headers:sbH(null,{Prefer:'return=minimal'}),body:JSON.stringify(o),keepalive:true}).then(r=>{if(!r.ok)throw r.status});
+function saveOrder(o){if(!sbOn())return;postOrder(o).catch(c=>{if(c>=400&&c<500)return;try{localStorage.setItem('sultana_pending',JSON.stringify([...readQ(),o].slice(-20)))}catch(e){}})}
+async function flushPending(){if(!sbOn())return;const q=readQ(),left=[];for(const o of q){try{await postOrder(o)}catch(c){if(!(c>=400&&c<500))left.push(o)}}try{localStorage.setItem('sultana_pending',JSON.stringify(left))}catch(e){}}
+const oTok=()=>{try{return sessionStorage.getItem('sOrdTok')}catch(e){return null}};
+let oList=[],oTab='new',oFails=0,oLockT=0;
+function oLockUI(){try{sessionStorage.removeItem('sOrdTok')}catch(e){}$('ordLogin').style.display='block';$('ordBody').style.display='none'}
+async function oLogin(){
+  const er=$('ordErr');er.textContent='';
+  if(!sbOn()||!ADMIN_EMAIL){er.textContent='Orders ke liye ADMIN_EMAIL set karna baqi hai.';return}
+  if(Date.now()<oLockT){er.textContent='Thora ruko, phir try karo.';return}
+  try{const r=await fetch(SB_URL+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({email:ADMIN_EMAIL,password:$('ordPw').value})});
+    const j=await r.json();if(!r.ok||!j.access_token)throw new Error(j.error_description||j.msg||'login fail');
+    try{sessionStorage.setItem('sOrdTok',j.access_token)}catch(e){}$('ordPw').value='';oFails=0;showOrders()}
+  catch(e){oFails++;er.textContent=(e&&e.message&&e.message!=='login fail')?(/failed to fetch/i.test(e.message)?'Internet ya SB_URL ka masla hai.':e.message):'Ghalat password.';if(oFails>=5){oLockT=Date.now()+30000;oFails=0}}
+}
+async function oApi(path,opt={}){const r=await fetch(SB_URL+'/rest/v1/orders'+path,{...opt,headers:sbH(oTok(),opt.headers||{})});if(r.status===401||r.status===403){oLockUI();throw new Error('locked')}if(!r.ok)throw new Error(r.status);return r}
+async function loadOrders(){try{oList=await(await oApi('?select=*&order=created_at.desc&limit=200')).json();renderOrders()}catch(e){if(e.message!=='locked')$('ordList').innerHTML='<p class="empty" style="padding:24px 0">Orders load nahi hue. Internet check karo.</p>'}}
+function showOrders(){$('ordLogin').style.display='none';$('ordBody').style.display='block';loadOrders()}
+const oAct=o=>['new','confirmed','shipped'].includes(o.status);
+function renderOrders(){
+  const a=oList.filter(oAct),d=oList.filter(o=>!oAct(o));
+  $('tNew').textContent='NEW ('+a.length+')';$('tDone').textContent='DONE ('+d.length+')';
+  $('tNew').classList.toggle('on',oTab==='new');$('tDone').classList.toggle('on',oTab==='done');
+  $('ordList').innerHTML=(oTab==='new'?a:d).map(o=>{const id=esc(o.id);return `<div class="oc"><div class="oh"><b>${esc(o.name)}</b><small>${esc(new Date(o.created_at).toLocaleString('en-PK'))}</small></div><div class="ol"><a href="tel:+${esc(o.phone)}">📞 +${esc(o.phone)}</a> · <a href="https://wa.me/${esc(o.phone)}" target="_blank" rel="noopener">WhatsApp</a></div><div class="ol">📍 ${esc(o.city?o.city+' · ':'')}${esc(o.address)}</div><ul>${(Array.isArray(o.items)?o.items:[]).map(i=>`<li>${esc(i.name)}${i.sub?' ('+esc(i.sub)+')':''} × ${esc(i.qty)}</li>`).join('')}</ul><div class="ot">Rs.${fmt(num(o.total))}${o.city!=null?' · Delivery '+(Number(o.delivery)?'Rs.'+fmt(Number(o.delivery)):'FREE'):''}<span class="stt">${SLBL[o.status]||esc(o.status)}</span></div><div class="oa">${oAct(o)?`<button class="ob" data-s="${NEXT[o.status]}" data-id="${id}">▶ ${SLBL[NEXT[o.status]].toUpperCase()}</button><button class="ob" data-s="cancelled" data-id="${id}">CANCEL</button>`:''}<button class="ob del" data-del="1" data-id="${id}">DELETE</button></div></div>`}).join('')||'<p class="empty" style="padding:24px 0">Koi order nahi.</p>';
+}
+$('ordList').onclick=async e=>{const b=e.target.closest('button[data-id]');if(!b)return;const id=b.dataset.id;
+  try{
+    if(b.dataset.s){await oApi('?id=eq.'+encodeURIComponent(id),{method:'PATCH',headers:{Prefer:'return=minimal'},body:JSON.stringify({status:b.dataset.s})});const o=oList.find(x=>x.id===id);if(o)o.status=b.dataset.s;toast('Updated ✓')}
+    else if(b.dataset.del){if(!confirm('Ye order hamesha ke liye delete karun?'))return;await oApi('?id=eq.'+encodeURIComponent(id),{method:'DELETE',headers:{Prefer:'return=minimal'}});oList=oList.filter(x=>x.id!==id);toast('Deleted ✓')}
+    renderOrders();
+  }catch(err){if(err.message!=='locked')toast('Action fail hua')}};
+$('mOrders').onclick=e=>{e.preventDefault();closeAll();openP('ordP');oTok()?showOrders():oLockUI()};
+$('ordX').onclick=closeAll;$('ordGo').onclick=oLogin;$('ordPw').onkeydown=e=>{if(e.key==='Enter')oLogin()};
+$('tNew').onclick=()=>{oTab='new';renderOrders()};$('tDone').onclick=()=>{oTab='done';renderOrders()};
+$('oRef').onclick=loadOrders;$('oLock').onclick=()=>{oLockUI();$('ordPw').focus()};
+
 /* customer: my orders tracking */
-  const STEPS=['new','confirmed','shipped','delivered'],SLBL={new:'Pending',confirmed:'Confirmed',shipped:'Shipped',delivered:'Delivered',cancelled:'Cancelled'};
+   const NEXT={new:'confirmed',confirmed:'shipped',shipped:'delivered'},STEPS=['new','confirmed','shipped','delivered'],SLBL={new:'Pending',confirmed:'Confirmed',shipped:'Shipped',delivered:'Delivered',cancelled:'Cancelled'};
 const MYK='sultana_my_orders';
 const myOrders=()=>{try{const v=JSON.parse(localStorage.getItem(MYK)||'[]');return Array.isArray(v)?v:[]}catch(e){return []}};
+function pruneMy(rows){const keep=myOrders().filter(o=>{const r=rows.find(x=>x.id===o.id);return !(r&&r.status==='delivered')}).slice(0,3);try{localStorage.setItem(MYK,JSON.stringify(keep))}catch(e){}return keep}
 function rememberOrder(o){try{localStorage.setItem(MYK,JSON.stringify([o,...myOrders()].slice(0,20)))}catch(e){}}
-function loadMy(){
-  const list=myOrders(),el=$('myList'),rows=readO();
+async function loadMy(){
+  let list=myOrders();const el=$('myList');
   if(!list.length){el.innerHTML='<p class="empty" style="padding:24px 0">Abhi koi order nahi.</p>';return}
-  el.innerHTML=list.map(o=>{const r=rows.find(x=>x.id===o.id),st=r?r.status:'new';return `<div class="oc"><div class="oh"><b>Order #${esc(String(o.id).slice(-6).toUpperCase())}</b><small>${esc(new Date(o.t).toLocaleDateString('en-PK'))}</small></div><div class="ot">Rs.${fmt(num(o.total))}<span class="stt">${SLBL[st]||esc(st)}</span></div>${st==='cancelled'||st==='delivered'?'':trkHTML(st,r&&r.progress,o.id)}</div>`}).join('');animTrk();
+  let rows=[];
+  if(sbOn()){try{const r=await fetch(SB_URL+'/rest/v1/rpc/track_orders',{method:'POST',headers:sbH(null),body:JSON.stringify({ids:list.map(o=>o.id)})});if(r.ok)rows=await r.json()}catch(e){}}
+  list=pruneMy(rows);if(!list.length){el.innerHTML='<p class="empty" style="padding:24px 0">Abhi koi order nahi.</p>';return}
+  el.innerHTML=list.map(o=>{const r=rows.find(x=>x.id===o.id),st=r?r.status:'new',idx=STEPS.indexOf(st);
+    return `<div class="oc"><div class="oh"><b>Order #${esc(String(o.id).slice(-6).toUpperCase())}</b><small>${esc(new Date(o.t).toLocaleDateString('en-PK'))}</small></div>${r&&Array.isArray(r.items)?`<ul>${r.items.map(i=>`<li>${esc(i.name)}${i.sub?' ('+esc(i.sub)+')':''} × ${esc(i.qty)}</li>`).join('')}</ul>`:''}<div class="ot">Rs.${fmt(num(o.total))}<span class="stt">${SLBL[st]||esc(st)}</span></div>${st==='cancelled'||st==='delivered'?'':trkHTML(st,r&&r.progress,o.id)}</div>`}).join('');animTrk();
 }
+setInterval(()=>{if($('myP').classList.contains('open')&&document.visibilityState==='visible')loadMy()},15000);
 /* floating "your truck" box - only for orders placed on this device */
-const DISK='sultana_box_dis';
+const DISK='sultana_box_dis';let boxSig='';
 const disMap=()=>{try{return JSON.parse(localStorage.getItem(DISK)||'{}')||{}}catch(e){return {}}};
-function refreshBox(){
-  const box=$('trkBox'),dis=disMap(),rows=readO(),stOf=x=>(rows.find(r=>r.id===x.id)||{status:'new'});
-  const o=myOrders().find(x=>!dis[x.id]&&!['delivered','cancelled'].includes(stOf(x).status)&&(stOf(x).status!=='new'||Date.now()-x.t<86400000));
-  if(!o){box.classList.remove('show');return}
-  const r=stOf(o),g=Math.max(0,Math.min(95,Number(r.progress)||0));box.dataset.id=o.id;
-  box.innerHTML=`<div class="tb-h"><b>Order #${esc(String(o.id).slice(-6).toUpperCase())}</b><span>${capOf(r.status,g)}</span></div><button class="tb-x" aria-label="Hide">✕</button>${trkHTML(r.status,g,o.id,1)}`;
-  box.classList.add('show');animTrk();
+async function refreshBox(){
+  const box=$('trkBox');if(!box)return;
+  const list=myOrders().slice(0,5);if(!list.length||!sbOn()){box.classList.remove('show');return}
+  let rows=[];try{const r=await fetch(SB_URL+'/rest/v1/rpc/track_orders',{method:'POST',headers:sbH(null),body:JSON.stringify({ids:list.map(o=>o.id)})});if(r.ok)rows=await r.json()}catch(e){}
+  if(rows.length)pruneMy(rows);const dis=disMap(),DAY=86400000;
+  for(const o of list){
+    const r=rows.find(x=>x.id===o.id),st=r?r.status:'new';
+    if(st==='cancelled'||st==='delivered'||dis[o.id]===st)continue;
+    if(Date.now()-o.t>30*DAY)continue;
+    const g=Math.max(0,Math.min(95,Number(r&&r.progress)||0)),sig=o.id+st+g;
+    if(sig!==boxSig||!box.classList.contains('show')){boxSig=sig;box.dataset.id=o.id;box.dataset.st=st;
+      box.innerHTML=`<div class="tb-h"><b>Order #${esc(String(o.id).slice(-6).toUpperCase())}</b><span>${capOf(st,g)}</span></div><button class="tb-x" aria-label="Hide">✕</button>${trkHTML(st,g,o.id,1)}`;
+      box.classList.add('show');animTrk()}
+    return;
+  }
+  box.classList.remove('show');
 }
-$('trkBox').onclick=e=>{const box=$('trkBox');if(e.target.closest('.tb-x')){const d=disMap();d[box.dataset.id]=1;try{localStorage.setItem(DISK,JSON.stringify(d))}catch(x){}refreshBox();return}openP('myP');loadMy()};
+$('trkBox').onclick=e=>{const box=$('trkBox');if(e.target.closest('.tb-x')){const d=disMap();d[box.dataset.id]=box.dataset.st;try{localStorage.setItem(DISK,JSON.stringify(d))}catch(x){}box.classList.remove('show');refreshBox();return}openP('myP');loadMy()};
+$('trkBox').onkeydown=e=>{if(e.key==='Enter'&&e.target===$('trkBox'))$('trkBox').click()};
+$('mMy').onclick=e=>{e.preventDefault();closeAll();openP('myP');loadMy()};
+$('myX').onclick=closeAll;$('myRef').onclick=loadMy;
+setInterval(()=>{if(document.visibilityState==='visible')refreshBox()},20000);
+setTimeout(refreshBox,800);
+let dip=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();dip=e});
+window.addEventListener('appinstalled',()=>{dip=null;toast('App install ho gayi ✓')});
+function installApp(){
+  if((window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone){toast('App pehle se install hai ✓');return}
+  if(dip){const d=dip;dip=null;d.prompt();return}
+  alert(/iphone|ipad|ipod/i.test(navigator.userAgent)?'Safari me neeche Share button dabao, phir "Add to Home Screen" chuno.':'Browser ke menu (⋮) me "Install app" ya "Add to Home screen" chuno.')
+}
+$('mApp').onclick=e=>{e.preventDefault();closeAll();installApp()};$('myApp').onclick=installApp;
+
+/* stock + reviews in product modal */
+function modalStock(p){const st=stockOf(p),so=st===0;$('mLow').textContent=(st!==null&&st>0&&st<5)?'Only '+st+' Left - Jaldi Order Karo!':'';$('mAdd').disabled=so;$('mAdd').textContent=so?'OUT OF STOCK':'ADD TO BAG';$('mBuy').style.display=so?'none':''}
+let rvStar=0,rvKey='',rvCache=[];
+const starTxt=n=>'★'.repeat(n)+'☆'.repeat(5-n);
+function setStars(n){rvStar=n;[...$('rvStars').children].forEach((b,i)=>b.classList.toggle('on',i<n))}
+function renderRv(){$('rvList').innerHTML=rvCache.length?rvCache.map(r=>`<div class="rvi"><b>${esc(r.name)}</b><small>${esc(new Date(r.created_at).toLocaleDateString('en-PK'))}</small><span class="st">${starTxt(r.stars)}</span>${esc(r.comment)}</div>`).join(''):'<p style="color:var(--mut);font-size:13px">Abhi koi review nahi. Pehla review aap likhein!</p>'}
+async function initReviews(p){
+  rvKey=pkey(p);rvCache=[];setStars(0);$('rvName').value='';$('rvText').value='';$('rvErr').textContent='';
+  $('rvw').style.display=sbOn()?'block':'none';if(!sbOn())return;
+  $('rvList').innerHTML='<p style="color:var(--mut);font-size:13px">Loading...</p>';const k=rvKey;
+  try{const r=await fetch(SB_URL+'/rest/v1/reviews?product_key=eq.'+encodeURIComponent(k)+'&select=name,stars,comment,created_at&order=created_at.desc&limit=30',{headers:{apikey:SB_KEY}});if(!r.ok)throw 0;const j=await r.json();if(k===rvKey){rvCache=j;renderRv()}}
+  catch(e){if(k===rvKey)$('rvList').innerHTML='<p style="color:var(--mut);font-size:13px">Reviews load nahi hue.</p>'}
+}
+$('rvStars').onclick=e=>{const b=e.target.closest('button');if(b)setStars(+b.dataset.v)};
+$('rvSend').onclick=async()=>{
+  const er=$('rvErr');er.textContent='';const name=clean($('rvName').value),text=String($('rvText').value).replace(/[<>`]/g,'').replace(/\s+/g,' ').trim().substring(0,400);
+  if(name.length<2)return er.textContent='Apna naam likho.';if(!rvStar)return er.textContent='Stars select karo (1-5).';if(text.length<2)return er.textContent='Comment likho.';
+  if(Date.now()-(parseInt(localStorage.getItem('lastReview')||'0')||0)<30000)return er.textContent='30 second ruko, phir dobara review do.';
+  $('rvSend').disabled=true;
+  try{const r=await fetch(SB_URL+'/rest/v1/reviews',{method:'POST',headers:sbH(null,{Prefer:'return=minimal'}),body:JSON.stringify({product_key:rvKey,name,stars:rvStar,comment:text})});if(!r.ok)throw 0;
+    try{localStorage.setItem('lastReview',String(Date.now()))}catch(e){}
+    rvCache.unshift({name,stars:rvStar,comment:text,created_at:new Date().toISOString()});renderRv();
+    const s=RSUM[rvKey]||(RSUM[rvKey]={n:0,t:0});s.n++;s.t+=rvStar;s.avg=s.t/s.n;
+    $('rvName').value='';$('rvText').value='';setStars(0);toast('Review add ho gaya ✓');renderProducts()}
+  catch(e){er.textContent='Review nahi gaya. Baad me try karo.'}
+  $('rvSend').disabled=false;
+};
+flushPending();
+
 /* theme */
-const HEX=/^#[0-9a-f]{6}$/i;
+  const HEX=/^#[0-9a-f]{6}$/i;
 const THEME_DEF={paper:'#ffffff',ivory:'#f5f5f5',txt:'#111111',ink:'#111111',onink:'#ffffff',gold:'#f85606',wine:'#f85606',foot:'#000000',neon:false,neonColor:'#ff2bd6',glow:60,anim:'soft',heading:'Cormorant Garamond',radius:'sharp'};
 const FONTS={'Cormorant Garamond':'Cormorant+Garamond:wght@500;600;700','Playfair Display':'Playfair+Display:wght@600;700','Bodoni Moda':'Bodoni+Moda:wght@500;600;700','Marcellus':'Marcellus','Jost':'Jost:wght@500;600'};
 function getTheme(){let t={};try{t=JSON.parse(store.get('sultanaTheme','{}'))||{}}catch(e){}return {...THEME_DEF,...t}}
@@ -443,13 +550,13 @@ function ugBan(n){$('ugBan').innerHTML=curCat==='Under Garments'&&!q?`<div class
 function renderProducts(){
   const list=products.map((p,i)=>({p,i})).filter(({p})=>(curCat==='All'?(p.cat!==UGC||!!q):p.cat===curCat)&&(p.name+' '+(p.sub||'')).toLowerCase().includes(q));
   $('grid').innerHTML=list.map(({p,i})=>{const off=offPct(p);
-    return `<article class="card${stockOf(p)===0?' so':''}"><div class="cimg" data-i="${i}"><img src="${esc(imgOf(p))}" alt="${esc(p.name)}" loading="lazy">${off?`<span class="off">${off}% OFF</span>`:''}</div><h3>${esc(p.name)}</h3><div class="sub">${esc(p.sub||p.cat||'')}</div><div class="pr">${off?`<s>Rs.${fmt(num(p.oldPrice))}</s>`:''}<b>Rs.${fmt(num(p.price))}</b></div>${stockOf(p)>0&&stockOf(p)<5?`<div class="low">Only ${stockOf(p)} Left - Jaldi Order Karo!</div>`:''}<button class="add${stockOf(p)===0?' soldout':''}" data-add="${i}"${stockOf(p)===0?' disabled':''}>${stockOf(p)===0?'OUT OF STOCK':'ADD TO BAG'}</button></article>`}).join('')||'<p class="empty">Koi product nahi mila</p>';$('grid').querySelectorAll('.card').forEach(c=>c.classList.add('rev-el'));observeReveal();ugBan(list.length);
+    const st=stockOf(p),so=st===0,sm=RSUM[pkey(p)];
+    return `<article class="card${so?' so':''}"><div class="cimg" data-i="${i}"><img src="${esc(imgOf(p))}" alt="${esc(p.name)}" loading="lazy">${off?`<span class="off">${off}% OFF</span>`:''}</div><h3>${esc(p.name)}</h3><div class="sub">${esc(p.sub||p.cat||'')}</div><div class="pr">${off?`<s>Rs.${fmt(num(p.oldPrice))}</s>`:''}<b>Rs.${fmt(num(p.price))}</b></div>${sm?`<div class="rt"><b>★</b> ${sm.avg.toFixed(1)} (${sm.n})</div>`:''}${st!==null&&st>0&&st<5?`<div class="low">Only ${st} Left - Jaldi Order Karo!</div>`:''}<button class="add${so?' soldout':''}" data-add="${i}"${so?' disabled':''}>${so?'OUT OF STOCK':'ADD TO BAG'}</button></article>`}).join('')||'<p class="empty">Koi product nahi mila</p>';$('grid').querySelectorAll('.card').forEach(c=>c.classList.add('rev-el'));observeReveal();ugBan(list.length);
 }
 $('grid').onclick=e=>{const a=e.target.closest('[data-add]');if(a){addToCart(products[+a.dataset.add],a);return}const c=e.target.closest('.cimg');if(c)openModal(+c.dataset.i)};
 $('grid').addEventListener('error',e=>{if(e.target.tagName==='IMG'&&e.target.src!==FALL)e.target.src=FALL},true);
 
-function modalStock(p){const st=stockOf(p),so=st===0;$('mLow').textContent=st>0&&st<5?'Only '+st+' Left - Jaldi Order Karo!':'';$('mAdd').disabled=so;$('mAdd').textContent=so?'OUT OF STOCK':'ADD TO BAG';$('mBuy').style.display=so?'none':''}
-function openModal(i){const p=products[i];if(!p)return;modalStock(p);cur=i;const im=$('mImg');im.onerror=()=>im.src=FALL;im.src=imgOf(p);$('mName').textContent=p.name+(p.sub?' · '+p.sub:'');$('mPrice').textContent='Rs.'+fmt(num(p.price));$('mOld').textContent=offPct(p)?'Rs.'+fmt(num(p.oldPrice)):'';$('modal').style.display='block';document.body.style.overflow='hidden'}
+function openModal(i){const p=products[i];if(!p)return;cur=i;const im=$('mImg');im.onerror=()=>im.src=FALL;im.src=imgOf(p);$('mName').textContent=p.name+(p.sub?' · '+p.sub:'');$('mPrice').textContent='Rs.'+fmt(num(p.price));$('mOld').textContent=offPct(p)?'Rs.'+fmt(num(p.oldPrice)):'';modalStock(p);initReviews(p);$('modal').style.display='block';document.body.style.overflow='hidden'}
 $('mX').onclick=closeAll;$('modal').onclick=e=>{if(e.target===$('modal'))closeAll()};
 $('mAdd').onclick=()=>{if(cur!==null){addToCart(products[cur],$('mAdd'));closeAll()}};
 $('mBuy').onclick=()=>{if(cur===null)return;cart=[{...products[cur],qty:1}];saveCart();closeAll();openCart()};
@@ -482,7 +589,7 @@ if(Date.now()-(parseInt(store.get('lastOrder','0'))||0)<30000)return fail('30 se
   const url='https://wa.me/'+ADMIN_WA+'?text='+encodeURIComponent(msg);
   store.set('lastOrder',String(Date.now()));
   if(!window.open(url,'_blank'))location.href=url;
-  const oid=uuid();store.set('sultanaOrders',JSON.stringify([{id:oid,created_at:new Date().toISOString(),status:'new',progress:0,name,phone:p2,city:city===FREE_CITY?FREE_CITY:'Other',address:addr,items:cart.map(c=>({name:clean(c.name),sub:clean(c.sub||''),qty:c.qty||1,price:num(c.price)})),delivery:dv,total:gt},...readO()].slice(0,300)));rememberOrder({id:oid,t:Date.now(),total:gt});
+  const oid=uuid();saveOrder({id:oid,name,phone:p2,city:city===FREE_CITY?FREE_CITY:'Other',address:addr,items:cart.map(c=>({name:clean(c.name),sub:clean(c.sub||''),qty:c.qty||1,price:num(c.price)})),delivery:dv,total:gt});rememberOrder({id:oid,t:Date.now(),total:gt});
   cart=[];saveCart();['cn','cp','ca','cc'].forEach(x=>$(x).value='');closeAll();renderCart();armVan(oid);toast('Order sent ✓');
 };
 
@@ -514,8 +621,8 @@ function trkHTML(st,prog,id,sm){
   const i=Math.max(0,STEPS.indexOf(st)),g=Math.max(0,Math.min(95,Number(prog)||0));let p=[0,33.3,66.6,100][i];if(st==='shipped')p=66.6+g/95*30;p=Math.round(p*10)/10;
   const cap=capOf(st,g);
   return `<div class="trk s-${st}" style="--p:${PPOS[id]!=null?PPOS[id]:0}" data-p="${p}" data-id="${esc(id||'')}"><div class="rdw${sm?' sm':''}"><div class="rd"><div class="fl"></div></div>${STEPS.map((s,k)=>`<i class="nd${k<=i?' on':''}" style="left:${k*33.3}%;--k:${k}"></i><span class="lb${k===i?' cur':''}" style="left:${k*33.3}%">${SLBL[s]}</span>`).join('')}<div class="vn"><s class="a"></s><s class="b"></s><u></u>${vanSVG(0)}${st==='delivered'?[0,60,120,180,240,300].map(a=>`<i class="k" style="--a:${a}deg"></i>`).join(''):''}</div></div>${sm?'':`<div class="tcap">${cap}</div>`}</div>`;
-}
-function animTrk(){requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.trk').forEach(t=>{t.style.setProperty('--p',t.dataset.p);if(t.dataset.id)PPOS[t.dataset.id]=+t.dataset.p})))}
+  }
+  function animTrk(){requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.trk').forEach(t=>{t.style.setProperty('--p',t.dataset.p);if(t.dataset.id)PPOS[t.dataset.id]=+t.dataset.p})))}
 function flyToCart(el){
   if(reduceMo()||!el||!el.getBoundingClientRect||!el.animate)return;
   const a=el.getBoundingClientRect(),b=$('cartBtn').getBoundingClientRect();if(!a.width||!b.width)return;
@@ -536,11 +643,23 @@ function renderReviews(){const im=readJSON('reviewImgs',[]).filter(Boolean);
 $('rNext').onclick=()=>$('rv').scrollBy({left:$('rv').clientWidth,behavior:'smooth'});
 $('rPrev').onclick=()=>$('rv').scrollBy({left:-$('rv').clientWidth,behavior:'smooth'});
 
-window.addEventListener('storage',e=>{const k=e.key||'';
-  if(k==='sultanaProducts'||k==='sultanaStock'){loadProducts();syncCart();renderCart();renderChips();renderProducts()}
-  if(k==='sultanaOrders'){refreshBox();if($('myP').classList.contains('open'))loadMy()}
-  if(k.startsWith('bn')||k==='aboutImg'||k==='reviewImgs'||k==='sultanaTheme')applySettings()});
-applySettings();renderChips();syncCart();renderProducts();renderCart();observeReveal();refreshBox();
+window.addEventListener('storage',e=>{
+  if(e.key==='sultanaProducts'){try{const v=JSON.parse(e.newValue||'[]');if(Array.isArray(v)){products=v.filter(p=>p&&p.name);renderChips();renderProducts()}}catch(x){}}
+  if(e.key&&(e.key.startsWith('bn')||e.key==='aboutImg'||e.key==='reviewImgs'||e.key==='sultanaTheme'))applySettings();
+});
+applySettings();renderChips();renderProducts();renderCart();observeReveal();
+async function syncShop(){
+  if(!sbOn())return false;
+  try{const hd={headers:{apikey:SB_KEY},cache:'no-store'};
+    const [a,b,c]=await Promise.all([fetch(SB_URL+'/rest/v1/site_settings?select=key,value',hd),fetch(SB_URL+'/rest/v1/product_stock?select=product_key,qty',hd).catch(()=>null),fetch(SB_URL+'/rest/v1/reviews?select=product_key,stars&limit=2000',hd).catch(()=>null)]);
+    if(!a.ok)return false;const rows=await a.json();if(!Array.isArray(rows))return false;
+    const o={};rows.forEach(x=>o[x.key]=x.value);
+    if(b&&b.ok){const m={};(await b.json()).forEach(x=>m[x.product_key]=x.qty);o.__stock=m}
+    if(c&&c.ok){const m={};(await c.json()).forEach(x=>{const s=m[x.product_key]||(m[x.product_key]={n:0,t:0});s.n++;s.t+=x.stars});Object.values(m).forEach(s=>s.avg=s.t/s.n);o.__rsum=m}
+    REMOTE=o;STOCK=o.__stock||{};RSUM=o.__rsum||{};try{localStorage.setItem('sultana_cache',JSON.stringify(o))}catch(e){}return true}
+  catch(e){return false}
+}
+syncShop().then(ok=>{if(ok){loadProducts();syncCart();renderCart();applySettings();renderChips();renderProducts();observeReveal()}});
 </script>
 </body>
 </html>
